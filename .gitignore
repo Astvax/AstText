@@ -1,0 +1,10 @@
+# Executables
+main
+train
+asttext
+
+# Object files
+*.o
+
+# Build directories
+build/
